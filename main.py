@@ -7,6 +7,13 @@ power, and together they drained the battery dry — so the laptop
 frames its untimely death as a casualty of tab hoarding, not of
 its own tired battery. The joke lands because every reader has
 been that owner, staring at a dead laptop they knew was doomed.
+The 47 tabs are the real culprits in the laptop's telling: half-read
+articles, videos queued for "later" that never came, docs opened in a
+panic and abandoned mid-sentence. The owner kept postponing the cleanup,
+one more tab at a time, until 1% arrived as the final witness.
+So the laptop dies with a formal accusation, not a whimper — blaming
+the tabs it never asked for, in the voice of a device that gave
+every warning and was ignored anyway.
 """
 
 # The excuse itself: the laptop's last words, blaming the tabs
