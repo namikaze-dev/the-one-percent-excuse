@@ -1,9 +1,16 @@
 #!/usr/bin/env python3
 """make.fun entry: The One Percent Excuse.
 
-Writes one line to /output/entry.txt: the laptop's excuse for dying at 1% battery.
+The laptop's dying words at 1% battery: a formal excuse blaming the
+47 Chrome tabs its owner refused to close. Each tab sipped a little
+power, and together they drained the battery dry — so the laptop
+frames its untimely death as a casualty of tab hoarding, not of
+its own tired battery. The joke lands because every reader has
+been that owner, staring at a dead laptop they knew was doomed.
 """
 
+# The excuse itself: the laptop's last words, blaming the tabs
+# the owner never closed for its death at one percent.
 TEXT = "At 1%, I hereby blame the 47 Chrome tabs you refused to close for my untimely death."
 
 
